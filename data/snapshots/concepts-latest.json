@@ -34,12 +34,12 @@
           "role": "reference"
         },
         {
-          "repo": "NVIDIA-NeMo/Speech",
-          "url": "https://github.com/NVIDIA-NeMo/Speech",
-          "note": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, an",
+          "repo": "espnet/espnet",
+          "url": "https://github.com/espnet/espnet",
+          "note": "End-to-End Speech Processing Toolkit",
           "role": "auto",
-          "stars": 18832,
-          "score": 71.1
+          "stars": 10038,
+          "score": 83.8
         }
       ],
       "queries": [
@@ -96,8 +96,8 @@
           "url": "https://github.com/NousResearch/hermes-agent",
           "note": "The agent that grows with you",
           "role": "auto",
-          "stars": 270689,
-          "score": 89.8
+          "stars": 271078,
+          "score": 88.2
         }
       ],
       "queries": [
@@ -160,8 +160,8 @@
           "url": "https://github.com/microsoft/ML-For-Beginners",
           "note": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
           "role": "auto",
-          "stars": 92744,
-          "score": 84.2
+          "stars": 92759,
+          "score": 84.9
         }
       ],
       "queries": [
@@ -220,12 +220,12 @@
           "role": "reference"
         },
         {
-          "repo": "NVIDIA-NeMo/Speech",
-          "url": "https://github.com/NVIDIA-NeMo/Speech",
-          "note": "A scalable generative AI framework built for researchers and developers working on Large Language Models, Multimodal, an",
+          "repo": "espnet/espnet",
+          "url": "https://github.com/espnet/espnet",
+          "note": "End-to-End Speech Processing Toolkit",
           "role": "auto",
-          "stars": 18832,
-          "score": 71.1
+          "stars": 10038,
+          "score": 83.8
         }
       ],
       "queries": [
@@ -283,7 +283,7 @@
           "note": "The largest collection of PyTorch image encoders / backbones. Including train, eval, inference, export scripts, and pret",
           "role": "auto",
           "stars": 37349,
-          "score": 78.6
+          "score": 82.1
         }
       ],
       "queries": [
@@ -340,8 +340,8 @@
           "url": "https://github.com/JasonKessler/scattertext",
           "note": "Beautiful visualizations of how language differs among document types.",
           "role": "auto",
-          "stars": 2352,
-          "score": 80
+          "stars": 2351,
+          "score": 72.5
         }
       ],
       "queries": [
@@ -403,7 +403,7 @@
           "url": "https://github.com/LibreTranslate/LibreTranslate",
           "note": "Free and Open Source Machine Translation API. Self-hosted, offline capable and easy to setup.",
           "role": "auto",
-          "stars": 17965,
+          "stars": 17971,
           "score": 91.7
         }
       ],
@@ -462,8 +462,8 @@
           "url": "https://github.com/huggingface/transformers",
           "note": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and",
           "role": "auto",
-          "stars": 169729,
-          "score": 74.9
+          "stars": 169758,
+          "score": 99.9
         }
       ],
       "queries": [
@@ -515,7 +515,7 @@
           "url": "https://github.com/microsoft/generative-ai-for-beginners",
           "note": "21 Lessons, Get Started Building with Generative AI ",
           "role": "auto",
-          "stars": 125224,
+          "stars": 125276,
           "score": 92.5
         }
       ],
@@ -574,8 +574,8 @@
           "url": "https://github.com/hiyouga/LlamaFactory",
           "note": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
           "role": "auto",
-          "stars": 76500,
-          "score": 78.2
+          "stars": 76528,
+          "score": 78.3
         }
       ],
       "queries": [
@@ -621,16 +621,16 @@
           "url": "https://github.com/JuliusBrussee/caveman",
           "note": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output,",
           "role": "auto",
-          "stars": 126213,
-          "score": 82.9
+          "stars": 126374,
+          "score": 81.2
         },
         {
           "repo": "DietrichGebert/ponytail",
           "url": "https://github.com/DietrichGebert/ponytail",
           "note": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
           "role": "auto",
-          "stars": 209338,
-          "score": 75
+          "stars": 210489,
+          "score": 75.3
         }
       ],
       "queries": [
@@ -678,12 +678,12 @@
           "role": "production"
         },
         {
-          "repo": "HKUDS/nanobot",
-          "url": "https://github.com/HKUDS/nanobot",
-          "note": "Your lightweight open-source personal agent.",
+          "repo": "iOfficeAI/AionUi",
+          "url": "https://github.com/iOfficeAI/AionUi",
+          "note": "Open-source 24/7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI Agent | Customize your a",
           "role": "auto",
-          "stars": 50704,
-          "score": 64.5
+          "stars": 34824,
+          "score": 64.9
         }
       ],
       "queries": [
@@ -736,8 +736,8 @@
           "url": "https://github.com/Graphify-Labs/graphify",
           "note": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill fo",
           "role": "auto",
-          "stars": 159898,
-          "score": 96.3
+          "stars": 160250,
+          "score": 96.2
         }
       ],
       "queries": [
@@ -783,16 +783,16 @@
           "url": "https://github.com/elder-plinius/CL4R1T4S",
           "note": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRA",
           "role": "auto",
-          "stars": 54061,
-          "score": 76.8
+          "stars": 54068,
+          "score": 75.7
         },
         {
           "repo": "langchain4j/langchain4j",
           "url": "https://github.com/langchain4j/langchain4j",
           "note": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unif",
           "role": "auto",
-          "stars": 13502,
-          "score": 60.5
+          "stars": 13505,
+          "score": 65.5
         }
       ],
       "queries": [
@@ -844,8 +844,8 @@
           "url": "https://github.com/langchain-ai/langchain",
           "note": "The agent engineering platform.",
           "role": "auto",
-          "stars": 150671,
-          "score": 88.3
+          "stars": 150713,
+          "score": 88.1
         }
       ],
       "queries": [
@@ -896,8 +896,8 @@
           "url": "https://github.com/MemPalace/mempalace",
           "note": "The best-benchmarked open-source AI memory system. And it's free.",
           "role": "auto",
-          "stars": 60911,
-          "score": 79
+          "stars": 60923,
+          "score": 79.6
         }
       ],
       "queries": [
@@ -945,12 +945,12 @@
           "role": "production"
         },
         {
-          "repo": "vllm-project/vllm",
-          "url": "https://github.com/vllm-project/vllm",
-          "note": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+          "repo": "huggingface/transformers",
+          "url": "https://github.com/huggingface/transformers",
+          "note": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and",
           "role": "auto",
-          "stars": 98680,
-          "score": 87.3
+          "stars": 169759,
+          "score": 90.3
         }
       ],
       "queries": [
@@ -1002,8 +1002,8 @@
           "url": "https://github.com/trycua/cua",
           "note": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data g",
           "role": "auto",
-          "stars": 35505,
-          "score": 91.6
+          "stars": 35565,
+          "score": 89.7
         }
       ],
       "queries": [
@@ -1056,8 +1056,8 @@
           "url": "https://github.com/morluto/rea",
           "note": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:      ",
           "role": "auto",
-          "stars": 496638,
-          "score": 75.2
+          "stars": 497396,
+          "score": 75.9
         }
       ],
       "queries": [
@@ -1108,8 +1108,8 @@
           "url": "https://github.com/herdrdev/herdr",
           "note": "the runtime your coding agents live on",
           "role": "auto",
-          "stars": 55223,
-          "score": 81.7
+          "stars": 55284,
+          "score": 80.8
         }
       ],
       "queries": [
@@ -1156,16 +1156,16 @@
           "url": "https://github.com/obra/superpowers",
           "note": "An agentic skills framework & software development methodology that works.",
           "role": "auto",
-          "stars": 336434,
-          "score": 83.2
+          "stars": 336838,
+          "score": 83.5
         },
         {
-          "repo": "LibreChat-AI/LibreChat",
-          "url": "https://github.com/LibreChat-AI/LibreChat",
-          "note": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu",
+          "repo": "anthropics/claude-plugins-official",
+          "url": "https://github.com/anthropics/claude-plugins-official",
+          "note": "Official, Anthropic-managed directory of high quality Claude Code Plugins.",
           "role": "auto",
-          "stars": 48118,
-          "score": 70.5
+          "stars": 49704,
+          "score": 66.9
         }
       ],
       "queries": [
@@ -1217,8 +1217,8 @@
           "url": "https://github.com/infiniflow/ragflow",
           "note": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure",
           "role": "auto",
-          "stars": 95454,
-          "score": 78.6
+          "stars": 95480,
+          "score": 79.3
         }
       ],
       "queries": [
@@ -1277,8 +1277,8 @@
           "url": "https://github.com/farion1231/cc-switch",
           "note": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official ",
           "role": "auto",
-          "stars": 160554,
-          "score": 86
+          "stars": 160741,
+          "score": 85.3
         }
       ],
       "queries": [
@@ -1337,8 +1337,8 @@
           "url": "https://github.com/BerriAI/litellm",
           "note": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tra",
           "role": "auto",
-          "stars": 64986,
-          "score": 98.7
+          "stars": 65002,
+          "score": 91.9
         }
       ],
       "queries": [
@@ -1392,7 +1392,7 @@
           "url": "https://github.com/dataelement/bisheng",
           "note": "BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines A",
           "role": "auto",
-          "stars": 12583,
+          "stars": 12588,
           "score": 70
         }
       ],
@@ -1452,8 +1452,8 @@
           "url": "https://github.com/ruvnet/ruflo",
           "note": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conver",
           "role": "auto",
-          "stars": 84119,
-          "score": 88.2
+          "stars": 84174,
+          "score": 87.1
         }
       ],
       "queries": [
@@ -1470,5 +1470,5 @@
       "maxImplementations": 3
     }
   ],
-  "autoUpdatedAt": "2026-12-11T23:16:40.595Z"
+  "autoUpdatedAt": "2026-12-12T22:00:34.300Z"
 }
