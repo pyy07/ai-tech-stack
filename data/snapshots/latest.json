@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:40:57.682Z",
+  "updatedAt": "2026-12-18T12:15:57.822Z",
   "layers": [
     {
       "id": "application",
@@ -49,15 +49,15 @@
         "url": "https://github.com/open-webui/open-webui",
         "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
         "language": "Svelte",
-        "stars": 161327,
+        "stars": 161413,
         "score": 71.7,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
           "star_growth_30d": 100,
-          "forks": 89.1,
-          "commit_activity": 94.4,
-          "downloads": 12
+          "forks": 88.9,
+          "commit_activity": 94.8,
+          "downloads": 12.1
         }
       },
       "topN": [
@@ -66,16 +66,67 @@
           "url": "https://github.com/open-webui/open-webui",
           "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
           "language": "Svelte",
-          "stars": 161327,
+          "stars": 161413,
           "score": 71.7,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
             "star_growth_30d": 100,
-            "forks": 89.1,
-            "commit_activity": 94.4,
-            "downloads": 12
+            "forks": 88.9,
+            "commit_activity": 94.8,
+            "downloads": 12.1
+          }
+        },
+        {
+          "fullName": "The-Vibe-Company/quivr",
+          "url": "https://github.com/The-Vibe-Company/quivr",
+          "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
+          "language": "Go",
+          "stars": 39707,
+          "score": 64.1,
+          "rank": 2,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 75.3,
+            "star_growth_30d": 43.5,
+            "forks": 66.5,
+            "commit_activity": 82.2,
+            "downloads": 0
+          }
+        },
+        {
+          "fullName": "lobehub/lobehub",
+          "url": "https://github.com/lobehub/lobehub",
+          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+          "language": "TypeScript",
+          "stars": 86751,
+          "score": 59.3,
+          "rank": 3,
+          "rankChange": 0,
+          "breakdown": {
+            "stars": 89.1,
+            "star_growth_30d": 65.8,
+            "forks": 84.6,
+            "commit_activity": 100,
+            "downloads": 5.4
+          }
+        },
+        {
+          "fullName": "ChatGPTNextWeb/NextChat",
+          "url": "https://github.com/ChatGPTNextWeb/NextChat",
+          "description": "✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS, Android, Linux, Windows.",
+          "language": "TypeScript",
+          "stars": 88973,
+          "score": 53,
+          "rank": 4,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 89.5,
+            "star_growth_30d": 24.5,
+            "forks": 100,
+            "commit_activity": 20.6,
+            "downloads": 0
           }
         },
         {
@@ -84,66 +135,15 @@
           "description": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
           "language": "TypeScript",
           "stars": 3435,
-          "score": 59.6,
-          "rank": 2,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 32.3,
-            "star_growth_30d": 31,
-            "forks": 41.7,
-            "commit_activity": 75.1,
-            "downloads": 100
-          }
-        },
-        {
-          "fullName": "lobehub/lobehub",
-          "url": "https://github.com/lobehub/lobehub",
-          "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
-          "language": "TypeScript",
-          "stars": 86733,
-          "score": 58,
-          "rank": 3,
-          "rankChange": 3,
-          "breakdown": {
-            "stars": 89.1,
-            "star_growth_30d": 57.4,
-            "forks": 84.8,
-            "commit_activity": 100,
-            "downloads": 7.8
-          }
-        },
-        {
-          "fullName": "The-Vibe-Company/quivr",
-          "url": "https://github.com/The-Vibe-Company/quivr",
-          "description": "An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugins for formats, models and business rules.",
-          "language": "Go",
-          "stars": 39701,
-          "score": 57.5,
-          "rank": 4,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 75.3,
-            "star_growth_30d": 24.6,
-            "forks": 67,
-            "commit_activity": 82.2,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "assistant-ui/assistant-ui",
-          "url": "https://github.com/assistant-ui/assistant-ui",
-          "description": "Typescript/React Library for AI Chat 💬🚀",
-          "language": "TypeScript",
-          "stars": 13668,
-          "score": 56.5,
+          "score": 51.8,
           "rank": 5,
-          "rankChange": -2,
+          "rankChange": -3,
           "breakdown": {
-            "stars": 56.6,
-            "star_growth_30d": 53.7,
-            "forks": 55.3,
-            "commit_activity": 89.9,
-            "downloads": 42.4
+            "stars": 32.2,
+            "star_growth_30d": 0,
+            "forks": 40.8,
+            "commit_activity": 75,
+            "downloads": 100
           }
         }
       ]
@@ -158,9 +158,9 @@
         "url": "https://github.com/cline/cline",
         "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
         "language": "TypeScript",
-        "stars": 72223,
+        "stars": 72258,
         "score": 91.4,
-        "rankChange": 4,
+        "rankChange": 0,
         "breakdown": {
           "stars": 87.6,
           "star_growth_30d": 100,
@@ -175,10 +175,10 @@
           "url": "https://github.com/cline/cline",
           "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
           "language": "TypeScript",
-          "stars": 72223,
+          "stars": 72258,
           "score": 91.4,
           "rank": 1,
-          "rankChange": 4,
+          "rankChange": 0,
           "breakdown": {
             "stars": 87.6,
             "star_growth_30d": 100,
@@ -192,16 +192,16 @@
           "url": "https://github.com/CopilotKit/CopilotKit",
           "description": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
           "language": "TypeScript",
-          "stars": 39310,
-          "score": 79.4,
+          "stars": 39328,
+          "score": 80.7,
           "rank": 2,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 76.8,
-            "star_growth_30d": 75,
+            "star_growth_30d": 82.2,
             "forks": 71.3,
             "commit_activity": 100,
-            "downloads": 77.1
+            "downloads": 75.7
           }
         },
         {
@@ -209,13 +209,13 @@
           "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
           "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
           "language": null,
-          "stars": 145205,
-          "score": 78.6,
+          "stars": 145219,
+          "score": 69.8,
           "rank": 3,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 100,
+            "star_growth_30d": 75.6,
             "forks": 100,
             "commit_activity": 0,
             "downloads": 0
@@ -226,16 +226,16 @@
           "url": "https://github.com/Eugeny/tabby",
           "description": "A terminal for a more modern age",
           "language": "TypeScript",
-          "stars": 75892,
-          "score": 63.8,
+          "stars": 75909,
+          "score": 61.6,
           "rank": 4,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 88.5,
-            "star_growth_30d": 86.5,
+            "star_growth_30d": 80.7,
             "forks": 69.6,
             "commit_activity": 50.2,
-            "downloads": 33.4
+            "downloads": 30.9
           }
         },
         {
@@ -243,16 +243,16 @@
           "url": "https://github.com/voideditor/void",
           "description": null,
           "language": "TypeScript",
-          "stars": 28693,
-          "score": 61.6,
+          "stars": 28692,
+          "score": 51.1,
           "rank": 5,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 71.2,
-            "star_growth_30d": 39.6,
+            "star_growth_30d": 0,
             "forks": 62.3,
             "commit_activity": 8.3,
-            "downloads": 100
+            "downloads": 98
           }
         }
       ]
@@ -267,7 +267,7 @@
         "url": "https://github.com/anomalyco/opencode",
         "description": "The open source coding agent.",
         "language": "Rust",
-        "stars": 233735,
+        "stars": 234075,
         "score": 100,
         "rankChange": 0,
         "breakdown": {
@@ -284,7 +284,7 @@
           "url": "https://github.com/anomalyco/opencode",
           "description": "The open source coding agent.",
           "language": "Rust",
-          "stars": 233735,
+          "stars": 234075,
           "score": 100,
           "rank": 1,
           "rankChange": 0,
@@ -301,15 +301,15 @@
           "url": "https://github.com/openai/codex",
           "description": "Coding agent that runs in your terminal",
           "language": "Rust",
-          "stars": 138897,
-          "score": 91.9,
+          "stars": 139028,
+          "score": 89.6,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 91.5,
-            "star_growth_30d": 89.9,
+            "star_growth_30d": 83.7,
             "forks": 95.3,
-            "commit_activity": 93.4,
+            "commit_activity": 93.1,
             "downloads": 0
           }
         },
@@ -318,16 +318,33 @@
           "url": "https://github.com/CodebuffAI/freebuff",
           "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
           "language": "TypeScript",
-          "stars": 14789,
-          "score": 74.4,
+          "stars": 14843,
+          "score": 74.9,
           "rank": 3,
-          "rankChange": 1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 54.8,
-            "star_growth_30d": 67.4,
-            "forks": 63,
-            "commit_activity": 92.9,
-            "downloads": 87.9
+            "star_growth_30d": 68.7,
+            "forks": 63.1,
+            "commit_activity": 92.5,
+            "downloads": 88.6
+          }
+        },
+        {
+          "fullName": "google-gemini/gemini-cli",
+          "url": "https://github.com/google-gemini/gemini-cli",
+          "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+          "language": "TypeScript",
+          "stars": 110051,
+          "score": 69.3,
+          "rank": 4,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 87.6,
+            "star_growth_30d": 50.5,
+            "forks": 90.7,
+            "commit_activity": 61.8,
+            "downloads": 0
           }
         },
         {
@@ -335,33 +352,16 @@
           "url": "https://github.com/1jehuang/jcode",
           "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
           "language": "Rust",
-          "stars": 22663,
-          "score": 67.6,
-          "rank": 4,
-          "rankChange": 2,
-          "breakdown": {
-            "stars": 61.8,
-            "star_growth_30d": 56.3,
-            "forks": 69.2,
-            "commit_activity": 93.2,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "QwenLM/qwen-code",
-          "url": "https://github.com/QwenLM/qwen-code",
-          "description": "An open-source AI coding agent that lives in your terminal.",
-          "language": "TypeScript",
-          "stars": 31434,
-          "score": 58.4,
+          "stars": 22670,
+          "score": 60.2,
           "rank": 5,
-          "rankChange": 2,
+          "rankChange": -1,
           "breakdown": {
-            "stars": 67.2,
-            "star_growth_30d": 61.3,
-            "forks": 73.1,
-            "commit_activity": 99.5,
-            "downloads": 24.7
+            "stars": 61.7,
+            "star_growth_30d": 35.7,
+            "forks": 69.2,
+            "commit_activity": 92.9,
+            "downloads": 0
           }
         }
       ]
@@ -376,14 +376,14 @@
         "url": "https://github.com/browser-use/browser-use",
         "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
         "language": "Python",
-        "stars": 123733,
-        "score": 90.3,
+        "stars": 123817,
+        "score": 92.8,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 81.9,
+          "star_growth_30d": 91.9,
           "forks": 100,
-          "commit_activity": 72.2,
+          "commit_activity": 72.1,
           "downloads": 96.6
         }
       },
@@ -393,15 +393,15 @@
           "url": "https://github.com/browser-use/browser-use",
           "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
           "language": "Python",
-          "stars": 123733,
-          "score": 90.3,
+          "stars": 123817,
+          "score": 92.8,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 81.9,
+            "star_growth_30d": 91.9,
             "forks": 100,
-            "commit_activity": 72.2,
+            "commit_activity": 72.1,
             "downloads": 96.6
           }
         },
@@ -410,15 +410,15 @@
           "url": "https://github.com/trycua/cua",
           "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
           "language": "Rust",
-          "stars": 36170,
+          "stars": 36293,
           "score": 85.4,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 78.1,
             "star_growth_30d": 100,
-            "forks": 71.1,
-            "commit_activity": 80.3,
+            "forks": 71.2,
+            "commit_activity": 80.2,
             "downloads": 0
           }
         },
@@ -427,15 +427,15 @@
           "url": "https://github.com/microsoft/playwright-mcp",
           "description": "Playwright MCP server",
           "language": "TypeScript",
-          "stars": 41158,
-          "score": 78,
+          "stars": 41204,
+          "score": 79.9,
           "rank": 3,
           "rankChange": 0,
           "breakdown": {
             "stars": 80.4,
-            "star_growth_30d": 72.6,
+            "star_growth_30d": 80.3,
             "forks": 76.2,
-            "commit_activity": 40.9,
+            "commit_activity": 41.2,
             "downloads": 100
           }
         },
@@ -444,13 +444,13 @@
           "url": "https://github.com/jackwener/OpenCLI",
           "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
           "language": "JavaScript",
-          "stars": 33569,
-          "score": 68.9,
+          "stars": 33605,
+          "score": 71.4,
           "rank": 4,
-          "rankChange": 2,
+          "rankChange": 0,
           "breakdown": {
             "stars": 76.8,
-            "star_growth_30d": 68.2,
+            "star_growth_30d": 75.3,
             "forks": 74.3,
             "commit_activity": 55.8,
             "downloads": 0
@@ -461,16 +461,16 @@
           "url": "https://github.com/browser-use/browser-harness",
           "description": "Let Claude Code, Codex or Cursor use your real Chrome, logged in as you. One prompt to set up. Open source, MIT.",
           "language": "Python",
-          "stars": 19518,
-          "score": 66.5,
+          "stars": 19531,
+          "score": 70.7,
           "rank": 5,
           "rankChange": 0,
           "breakdown": {
             "stars": 67.1,
-            "star_growth_30d": 36.3,
+            "star_growth_30d": 53.5,
             "forks": 65,
             "commit_activity": 56.2,
-            "downloads": 96.8
+            "downloads": 96.7
           }
         }
       ]
@@ -485,14 +485,14 @@
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
         "language": "Python",
-        "stars": 150900,
-        "score": 82.7,
+        "stars": 150940,
+        "score": 85.5,
         "rankChange": 0,
         "breakdown": {
           "stars": 93.9,
-          "star_growth_30d": 56.4,
+          "star_growth_30d": 67.7,
           "forks": 88.4,
-          "commit_activity": 73.3,
+          "commit_activity": 73.2,
           "downloads": 100
         }
       },
@@ -502,15 +502,15 @@
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
           "language": "Python",
-          "stars": 150900,
-          "score": 82.7,
+          "stars": 150940,
+          "score": 85.5,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 93.9,
-            "star_growth_30d": 56.4,
+            "star_growth_30d": 67.7,
             "forks": 88.4,
-            "commit_activity": 73.3,
+            "commit_activity": 73.2,
             "downloads": 100
           }
         },
@@ -519,16 +519,16 @@
           "url": "https://github.com/paperclipai/paperclip",
           "description": "The open-source app everyone uses to manage agents at work",
           "language": "TypeScript",
-          "stars": 122575,
-          "score": 76,
+          "stars": 122809,
+          "score": 76.1,
           "rank": 2,
-          "rankChange": 1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 88.2,
             "star_growth_30d": 100,
             "forks": 84.3,
             "commit_activity": 100,
-            "downloads": 33
+            "downloads": 33.3
           }
         },
         {
@@ -536,16 +536,16 @@
           "url": "https://github.com/langchain-ai/langgraph",
           "description": "Build resilient agents.",
           "language": "Python",
-          "stars": 46439,
-          "score": 73.2,
+          "stars": 46482,
+          "score": 73.8,
           "rank": 3,
-          "rankChange": 5,
+          "rankChange": 0,
           "breakdown": {
             "stars": 61.6,
-            "star_growth_30d": 67,
-            "forks": 66.1,
-            "commit_activity": 63.5,
-            "downloads": 93.5
+            "star_growth_30d": 69.5,
+            "forks": 66.2,
+            "commit_activity": 63.3,
+            "downloads": 93.4
           }
         },
         {
@@ -553,15 +553,15 @@
           "url": "https://github.com/bytedance/deer-flow",
           "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
           "language": "Python",
-          "stars": 86568,
-          "score": 72.9,
+          "stars": 86600,
+          "score": 73.5,
           "rank": 4,
-          "rankChange": -2,
+          "rankChange": 0,
           "breakdown": {
-            "stars": 78.6,
-            "star_growth_30d": 61.8,
+            "stars": 78.7,
+            "star_growth_30d": 63.6,
             "forks": 74.3,
-            "commit_activity": 82.7,
+            "commit_activity": 82.5,
             "downloads": 0
           }
         },
@@ -570,13 +570,13 @@
           "url": "https://github.com/gitroomhq/postiz-app",
           "description": "📨 The ultimate agentic social media scheduling tool 🤖",
           "language": "TypeScript",
-          "stars": 43992,
-          "score": 71.1,
+          "stars": 44091,
+          "score": 71.4,
           "rank": 5,
-          "rankChange": 2,
+          "rankChange": 0,
           "breakdown": {
             "stars": 60.1,
-            "star_growth_30d": 83.8,
+            "star_growth_30d": 84.4,
             "forks": 67.2,
             "commit_activity": 67.4,
             "downloads": 0
@@ -594,14 +594,14 @@
         "url": "https://github.com/langchain-ai/langchain",
         "description": "The agent engineering platform.",
         "language": "Python",
-        "stars": 150900,
-        "score": 80.7,
+        "stars": 150940,
+        "score": 82.1,
         "rankChange": 0,
         "breakdown": {
           "stars": 93.9,
-          "star_growth_30d": 47.3,
+          "star_growth_30d": 53.1,
           "forks": 87.5,
-          "commit_activity": 75.3,
+          "commit_activity": 75.2,
           "downloads": 100
         }
       },
@@ -611,15 +611,15 @@
           "url": "https://github.com/langchain-ai/langchain",
           "description": "The agent engineering platform.",
           "language": "Python",
-          "stars": 150900,
-          "score": 80.7,
+          "stars": 150940,
+          "score": 82.1,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 93.9,
-            "star_growth_30d": 47.3,
+            "star_growth_30d": 53.1,
             "forks": 87.5,
-            "commit_activity": 75.3,
+            "commit_activity": 75.2,
             "downloads": 100
           }
         },
@@ -628,15 +628,15 @@
           "url": "https://github.com/langgenius/dify",
           "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
           "language": "Python",
-          "stars": 163224,
-          "score": 80.4,
+          "stars": 163273,
+          "score": 79.3,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 95.3,
-            "star_growth_30d": 59.3,
+            "star_growth_30d": 56.3,
             "forks": 87.8,
-            "commit_activity": 90.7,
+            "commit_activity": 90.6,
             "downloads": 0
           }
         },
@@ -645,16 +645,16 @@
           "url": "https://github.com/n8n-io/n8n",
           "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
           "language": "TypeScript",
-          "stars": 214426,
-          "score": 76.6,
+          "stars": 214539,
+          "score": 78,
           "rank": 3,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 62.8,
+            "star_growth_30d": 68.3,
             "forks": 100,
             "commit_activity": 100,
-            "downloads": 52.9
+            "downloads": 53.1
           }
         },
         {
@@ -662,15 +662,15 @@
           "url": "https://github.com/langchain-ai/langgraph",
           "description": "Build resilient agents.",
           "language": "Python",
-          "stars": 46439,
+          "stars": 46482,
           "score": 73.3,
           "rank": 4,
           "rankChange": 0,
           "breakdown": {
             "stars": 73.6,
-            "star_growth_30d": 54.4,
+            "star_growth_30d": 54.5,
             "forks": 71.5,
-            "commit_activity": 65.2,
+            "commit_activity": 65.1,
             "downloads": 93.4
           }
         },
@@ -679,15 +679,15 @@
           "url": "https://github.com/bytedance/deer-flow",
           "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
           "language": "Python",
-          "stars": 86568,
-          "score": 71.5,
+          "stars": 86600,
+          "score": 71.1,
           "rank": 5,
           "rankChange": 0,
           "breakdown": {
             "stars": 84.3,
-            "star_growth_30d": 50.9,
+            "star_growth_30d": 49.9,
             "forks": 77.4,
-            "commit_activity": 84.9,
+            "commit_activity": 84.8,
             "downloads": 0
           }
         }
@@ -703,15 +703,15 @@
         "url": "https://github.com/ahujasid/mcp-for-blender",
         "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
         "language": "Python",
-        "stars": 39603,
-        "score": 82.7,
+        "stars": 39819,
+        "score": 82.8,
         "rankChange": 0,
         "breakdown": {
-          "stars": 83.1,
+          "stars": 83.2,
           "star_growth_30d": 100,
-          "forks": 76.4,
-          "commit_activity": 68.2,
-          "downloads": 77.5
+          "forks": 76.5,
+          "commit_activity": 68,
+          "downloads": 77.6
         }
       },
       "topN": [
@@ -720,16 +720,16 @@
           "url": "https://github.com/ahujasid/mcp-for-blender",
           "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
           "language": "Python",
-          "stars": 39603,
-          "score": 82.7,
+          "stars": 39819,
+          "score": 82.8,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
-            "stars": 83.1,
+            "stars": 83.2,
             "star_growth_30d": 100,
-            "forks": 76.4,
-            "commit_activity": 68.2,
-            "downloads": 77.5
+            "forks": 76.5,
+            "commit_activity": 68,
+            "downloads": 77.6
           }
         },
         {
@@ -737,50 +737,16 @@
           "url": "https://github.com/PrefectHQ/fastmcp",
           "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
           "language": "Python",
-          "stars": 29041,
-          "score": 82.2,
+          "stars": 29054,
+          "score": 79.7,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 77,
-            "star_growth_30d": 59,
+            "star_growth_30d": 49.1,
             "forks": 70.5,
             "commit_activity": 100,
             "downloads": 100
-          }
-        },
-        {
-          "fullName": "CoplayDev/unity-mcp",
-          "url": "https://github.com/CoplayDev/unity-mcp",
-          "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
-          "language": "C#",
-          "stars": 16768,
-          "score": 66.3,
-          "rank": 3,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 66.2,
-            "star_growth_30d": 67.7,
-            "forks": 60.9,
-            "commit_activity": 68,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "modelcontextprotocol/python-sdk",
-          "url": "https://github.com/modelcontextprotocol/python-sdk",
-          "description": "The official Python SDK for Model Context Protocol servers and clients",
-          "language": "Python",
-          "stars": 25185,
-          "score": 63.9,
-          "rank": 4,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 74.2,
-            "star_growth_30d": 45.4,
-            "forks": 79.2,
-            "commit_activity": 70.8,
-            "downloads": 0
           }
         },
         {
@@ -788,16 +754,50 @@
           "url": "https://github.com/modelcontextprotocol/servers",
           "description": "Model Context Protocol Reference Servers",
           "language": "TypeScript",
-          "stars": 92959,
-          "score": 61.7,
-          "rank": 5,
-          "rankChange": 0,
+          "stars": 92991,
+          "score": 62.5,
+          "rank": 3,
+          "rankChange": 2,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 63.4,
+            "star_growth_30d": 65.1,
             "forks": 100,
-            "commit_activity": 97.5,
-            "downloads": 4.2
+            "commit_activity": 98.1,
+            "downloads": 5.2
+          }
+        },
+        {
+          "fullName": "rocketride-org/rocketride-server",
+          "url": "https://github.com/rocketride-org/rocketride-server",
+          "description": "RocketRide is an open source AI meta-harness with the only enterprise-grade runtime built on C++. Build, test and publish durable agents that scale in production.",
+          "language": "Python",
+          "stars": 19843,
+          "score": 50.9,
+          "rank": 4,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 69.5,
+            "star_growth_30d": 0,
+            "forks": 93.1,
+            "commit_activity": 82.9,
+            "downloads": 0
+          }
+        },
+        {
+          "fullName": "CoplayDev/unity-mcp",
+          "url": "https://github.com/CoplayDev/unity-mcp",
+          "description": "Unity MCP acts as a bridge between AI assistants and your Unity Editor. Give your LLM tools to manage assets, control scenes, edit scripts, and automate tasks within Unity.",
+          "language": "C#",
+          "stars": 16792,
+          "score": 49,
+          "rank": 5,
+          "rankChange": -2,
+          "breakdown": {
+            "stars": 66.2,
+            "star_growth_30d": 59.9,
+            "forks": 60.9,
+            "commit_activity": 0,
+            "downloads": 0
           }
         }
       ]
@@ -812,12 +812,12 @@
         "url": "https://github.com/mem0ai/mem0",
         "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
         "language": "Python",
-        "stars": 70620,
-        "score": 85.9,
+        "stars": 70675,
+        "score": 86.1,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 95.2,
+          "star_growth_30d": 95.7,
           "forks": 100,
           "commit_activity": 42.3,
           "downloads": 0
@@ -829,13 +829,13 @@
           "url": "https://github.com/mem0ai/mem0",
           "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
           "language": "Python",
-          "stars": 70620,
-          "score": 85.9,
+          "stars": 70675,
+          "score": 86.1,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 95.2,
+            "star_growth_30d": 95.7,
             "forks": 100,
             "commit_activity": 42.3,
             "downloads": 0
@@ -846,33 +846,16 @@
           "url": "https://github.com/volcengine/OpenViking",
           "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
           "language": "Python",
-          "stars": 43791,
-          "score": 81.8,
+          "stars": 43836,
+          "score": 79.6,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 90.4,
-            "star_growth_30d": 100,
-            "forks": 87.1,
+            "star_growth_30d": 91.1,
+            "forks": 87.2,
             "commit_activity": 0,
             "downloads": 100
-          }
-        },
-        {
-          "fullName": "supermemoryai/supermemory",
-          "url": "https://github.com/supermemoryai/supermemory",
-          "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
-          "language": "TypeScript",
-          "stars": 32227,
-          "score": 68.5,
-          "rank": 3,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 84.2,
-            "star_growth_30d": 57.1,
-            "forks": 82.9,
-            "commit_activity": 0,
-            "downloads": 96.9
           }
         },
         {
@@ -880,16 +863,33 @@
           "url": "https://github.com/TencentCloud/TencentDB-Agent-Memory",
           "description": "TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.",
           "language": "TypeScript",
-          "stars": 31529,
-          "score": 64.5,
-          "rank": 4,
-          "rankChange": 0,
+          "stars": 31544,
+          "score": 68.8,
+          "rank": 3,
+          "rankChange": 1,
           "breakdown": {
             "stars": 83.7,
-            "star_growth_30d": 54,
+            "star_growth_30d": 65.9,
             "forks": 84.4,
             "commit_activity": 43.3,
             "downloads": 0
+          }
+        },
+        {
+          "fullName": "supermemoryai/supermemory",
+          "url": "https://github.com/supermemoryai/supermemory",
+          "description": "Memory and context engine + app that is extremely fast, scalable, and can be run fully locally. The Memory API for the AI era.",
+          "language": "TypeScript",
+          "stars": 32234,
+          "score": 66.5,
+          "rank": 4,
+          "rankChange": -1,
+          "breakdown": {
+            "stars": 84.2,
+            "star_growth_30d": 49.5,
+            "forks": 82.9,
+            "commit_activity": 0,
+            "downloads": 96.7
           }
         },
         {
@@ -897,16 +897,16 @@
           "url": "https://github.com/MemoriLabs/Memori",
           "description": "Memori is agent-native memory infrastructure. A LLM-agnostic layer that turns agent execution and conversation into structured, persistent state for production systems. Built for enterprise, Memori works with the data infrastructure you already run, no rip-and-replace, and deploys across managed cloud, single-tenant cloud, VPC, and on-premises.",
           "language": "Python",
-          "stars": 18650,
-          "score": 63.8,
+          "stars": 18672,
+          "score": 62.3,
           "rank": 5,
           "rankChange": 0,
           "breakdown": {
             "stars": 73.1,
-            "star_growth_30d": 81.4,
+            "star_growth_30d": 74.6,
             "forks": 90.5,
             "commit_activity": 0,
-            "downloads": 65.9
+            "downloads": 66.5
           }
         }
       ]
@@ -921,7 +921,7 @@
         "url": "https://github.com/BerriAI/litellm",
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
-        "stars": 65198,
+        "stars": 65271,
         "score": 100,
         "rankChange": 0,
         "breakdown": {
@@ -938,7 +938,7 @@
           "url": "https://github.com/BerriAI/litellm",
           "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
           "language": "Python",
-          "stars": 65198,
+          "stars": 65271,
           "score": 100,
           "rank": 1,
           "rankChange": 0,
@@ -955,15 +955,15 @@
           "url": "https://github.com/vercel/ai",
           "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source library for building AI-powered applications and agents ",
           "language": "TypeScript",
-          "stars": 28609,
-          "score": 82.9,
+          "stars": 28635,
+          "score": 84.3,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 82,
-            "star_growth_30d": 71.6,
+            "star_growth_30d": 76.8,
             "forks": 81.6,
-            "commit_activity": 81.3,
+            "commit_activity": 81.5,
             "downloads": 94.3
           }
         },
@@ -972,50 +972,50 @@
           "url": "https://github.com/openai/openai-python",
           "description": "The official Python library for the OpenAI API",
           "language": "Python",
-          "stars": 32396,
-          "score": 71.3,
+          "stars": 32404,
+          "score": 67.5,
           "rank": 3,
           "rankChange": 0,
           "breakdown": {
             "stars": 84.7,
-            "star_growth_30d": 61.9,
+            "star_growth_30d": 51.2,
             "forks": 78.9,
-            "commit_activity": 64,
+            "commit_activity": 64.2,
             "downloads": 0
           }
         },
         {
-          "fullName": "maziyarpanahi/openmed",
-          "url": "https://github.com/maziyarpanahi/openmed",
-          "description": "Local-first healthcare AI: clinical NER and HIPAA PII de-identification on hardware you control. 2,200+ medical models, 35 model-backed PII languages, and Python, MLX, Android and browser runtimes. Apache-2.0 SDK.",
-          "language": "Python",
-          "stars": 6257,
-          "score": 62.7,
+          "fullName": "openai/openai-node",
+          "url": "https://github.com/openai/openai-node",
+          "description": "Official JavaScript / TypeScript library for the OpenAI API",
+          "language": "TypeScript",
+          "stars": 11319,
+          "score": 60.4,
           "rank": 4,
-          "rankChange": 6,
+          "rankChange": 2,
           "breakdown": {
-            "stars": 48.8,
-            "star_growth_30d": 59.5,
-            "forks": 39.9,
-            "commit_activity": 78.3,
-            "downloads": 74.5
+            "stars": 61.8,
+            "star_growth_30d": 16.2,
+            "forks": 54.3,
+            "commit_activity": 65.3,
+            "downloads": 96.1
           }
         },
         {
-          "fullName": "TanStack/ai",
-          "url": "https://github.com/TanStack/ai",
-          "description": "🤖 Type-safe, provider-agnostic TypeScript AI SDK for streaming chat, tool calling, agents, and multimodal apps across OpenAI, Anthropic, Gemini, React, Vue, Svelte, and Solid.",
-          "language": "TypeScript",
-          "stars": 3435,
-          "score": 57.4,
+          "fullName": "567-labs/instructor",
+          "url": "https://github.com/567-labs/instructor",
+          "description": "structured outputs for llms ",
+          "language": "Python",
+          "stars": 14201,
+          "score": 59.9,
           "rank": 5,
-          "rankChange": -1,
+          "rankChange": 2,
           "breakdown": {
-            "stars": 35.8,
-            "star_growth_30d": 35.8,
-            "forks": 26.8,
-            "commit_activity": 69.3,
-            "downloads": 94.3
+            "stars": 66.7,
+            "star_growth_30d": 32.3,
+            "forks": 52,
+            "commit_activity": 53.8,
+            "downloads": 83.9
           }
         }
       ]
@@ -1030,14 +1030,14 @@
         "url": "https://github.com/ggml-org/llama.cpp",
         "description": "LLM inference in C/C++",
         "language": "C++",
-        "stars": 139523,
-        "score": 92.3,
+        "stars": 139701,
+        "score": 90.6,
         "rankChange": 0,
         "breakdown": {
           "stars": 93,
-          "star_growth_30d": 87.8,
+          "star_growth_30d": 82.9,
           "forks": 100,
-          "commit_activity": 93.8,
+          "commit_activity": 93.9,
           "downloads": 0
         }
       },
@@ -1047,15 +1047,15 @@
           "url": "https://github.com/ggml-org/llama.cpp",
           "description": "LLM inference in C/C++",
           "language": "C++",
-          "stars": 139523,
-          "score": 92.3,
+          "stars": 139701,
+          "score": 90.6,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 93,
-            "star_growth_30d": 87.8,
+            "star_growth_30d": 82.9,
             "forks": 100,
-            "commit_activity": 93.8,
+            "commit_activity": 93.9,
             "downloads": 0
           }
         },
@@ -1064,15 +1064,15 @@
           "url": "https://github.com/ollama/ollama",
           "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
           "language": "Go",
-          "stars": 190463,
-          "score": 86.6,
+          "stars": 190589,
+          "score": 84.4,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 83.7,
-            "forks": 93.2,
-            "commit_activity": 68.9,
+            "star_growth_30d": 77.5,
+            "forks": 93.3,
+            "commit_activity": 69.5,
             "downloads": 0
           }
         },
@@ -1081,50 +1081,50 @@
           "url": "https://github.com/51bodila/all-uncensored-ai",
           "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "language": "Python",
-          "stars": 7240,
-          "score": 53.4,
+          "stars": 7759,
+          "score": 57.7,
           "rank": 3,
-          "rankChange": 3,
+          "rankChange": 0,
           "breakdown": {
-            "stars": 26.6,
-            "star_growth_30d": 90.2,
-            "forks": 26.3,
-            "commit_activity": 45.8,
+            "stars": 28.1,
+            "star_growth_30d": 100,
+            "forks": 28,
+            "commit_activity": 46.3,
             "downloads": 0
           }
         },
         {
-          "fullName": "different-ai/openwork",
-          "url": "https://github.com/different-ai/openwork",
-          "description": "The open-source alternative to Claude Cowork (powered by opencode)",
-          "language": "TypeScript",
-          "stars": 24807,
-          "score": 52.9,
-          "rank": 4,
-          "rankChange": 1,
-          "breakdown": {
-            "stars": 54.2,
-            "star_growth_30d": 46.3,
-            "forks": 51.3,
-            "commit_activity": 92.8,
-            "downloads": 38
-          }
-        },
-        {
-          "fullName": "MODSetter/SurfSense",
-          "url": "https://github.com/MODSetter/SurfSense",
-          "description": "Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9",
+          "fullName": "MakazhanAlpamys/Soup",
+          "url": "https://github.com/MakazhanAlpamys/Soup",
+          "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
           "language": "Python",
-          "stars": 17517,
-          "score": 52.9,
-          "rank": 5,
-          "rankChange": 3,
+          "stars": 11264,
+          "score": 57,
+          "rank": 4,
+          "rankChange": 2,
           "breakdown": {
-            "stars": 46.4,
-            "star_growth_30d": 36.3,
-            "forks": 43.5,
-            "commit_activity": 95.6,
+            "stars": 36.5,
+            "star_growth_30d": 57.3,
+            "forks": 45,
+            "commit_activity": 91.6,
             "downloads": 0
+          }
+        },
+        {
+          "fullName": "LearningCircuit/local-deep-research",
+          "url": "https://github.com/LearningCircuit/local-deep-research",
+          "description": " ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arXiv, PubMed, your private documents. Everything Local & Encrypted.",
+          "language": "Python",
+          "stars": 9821,
+          "score": 54.8,
+          "rank": 5,
+          "rankChange": 6,
+          "breakdown": {
+            "stars": 33.4,
+            "star_growth_30d": 41,
+            "forks": 32.4,
+            "commit_activity": 88.2,
+            "downloads": 71.5
           }
         }
       ]
@@ -1139,14 +1139,14 @@
         "url": "https://github.com/Graphify-Labs/graphify",
         "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
         "language": "Python",
-        "stars": 161966,
-        "score": 96.3,
+        "stars": 162317,
+        "score": 96.2,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
           "star_growth_30d": 100,
           "forks": 92.8,
-          "commit_activity": 87.3,
+          "commit_activity": 87.2,
           "downloads": 0
         }
       },
@@ -1156,49 +1156,15 @@
           "url": "https://github.com/Graphify-Labs/graphify",
           "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
           "language": "Python",
-          "stars": 161966,
-          "score": 96.3,
+          "stars": 162317,
+          "score": 96.2,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
             "star_growth_30d": 100,
             "forks": 92.8,
-            "commit_activity": 87.3,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "langchain-ai/langchain",
-          "url": "https://github.com/langchain-ai/langchain",
-          "description": "The agent engineering platform.",
-          "language": "Python",
-          "stars": 150900,
-          "score": 86.4,
-          "rank": 2,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 98.8,
-            "star_growth_30d": 58.8,
-            "forks": 100,
-            "commit_activity": 79.7,
-            "downloads": 100
-          }
-        },
-        {
-          "fullName": "infiniflow/ragflow",
-          "url": "https://github.com/infiniflow/ragflow",
-          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-          "language": "Go",
-          "stars": 95640,
-          "score": 80.9,
-          "rank": 3,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 90.7,
-            "star_growth_30d": 63.8,
-            "forks": 88.3,
-            "commit_activity": 91.4,
+            "commit_activity": 87.2,
             "downloads": 0
           }
         },
@@ -1207,16 +1173,33 @@
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "stars": 123199,
-          "score": 78.2,
-          "rank": 4,
-          "rankChange": 0,
+          "stars": 123294,
+          "score": 85.5,
+          "rank": 2,
+          "rankChange": 2,
           "breakdown": {
             "stars": 95.2,
-            "star_growth_30d": 78.7,
+            "star_growth_30d": 77.8,
             "forks": 87.3,
-            "commit_activity": 94.2,
-            "downloads": 55.4
+            "commit_activity": 93.9,
+            "downloads": 80.8
+          }
+        },
+        {
+          "fullName": "langchain-ai/langchain",
+          "url": "https://github.com/langchain-ai/langchain",
+          "description": "The agent engineering platform.",
+          "language": "Python",
+          "stars": 150940,
+          "score": 82,
+          "rank": 3,
+          "rankChange": -1,
+          "breakdown": {
+            "stars": 98.7,
+            "star_growth_30d": 63,
+            "forks": 100,
+            "commit_activity": 79.4,
+            "downloads": 0
           }
         },
         {
@@ -1224,16 +1207,33 @@
           "url": "https://github.com/unclecode/crawl4ai",
           "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
           "language": "Python",
-          "stars": 89103,
-          "score": 71.3,
-          "rank": 5,
-          "rankChange": 0,
+          "stars": 89143,
+          "score": 81.2,
+          "rank": 4,
+          "rankChange": 1,
           "breakdown": {
             "stars": 89.5,
-            "star_growth_30d": 61.2,
+            "star_growth_30d": 63.4,
             "forks": 85,
-            "commit_activity": 59.6,
-            "downloads": 68.7
+            "commit_activity": 59.4,
+            "downloads": 100
+          }
+        },
+        {
+          "fullName": "infiniflow/ragflow",
+          "url": "https://github.com/infiniflow/ragflow",
+          "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+          "language": "Go",
+          "stars": 95662,
+          "score": 76.6,
+          "rank": 5,
+          "rankChange": -2,
+          "breakdown": {
+            "stars": 90.7,
+            "star_growth_30d": 52,
+            "forks": 88.4,
+            "commit_activity": 91.1,
+            "downloads": 0
           }
         }
       ]
@@ -1248,14 +1248,14 @@
         "url": "https://github.com/milvus-io/milvus",
         "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
         "language": "Go",
-        "stars": 46896,
-        "score": 92,
+        "stars": 46905,
+        "score": 91.4,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 86.7,
+          "star_growth_30d": 85,
           "forks": 100,
-          "commit_activity": 84.8,
+          "commit_activity": 84.9,
           "downloads": 0
         }
       },
@@ -1265,15 +1265,15 @@
           "url": "https://github.com/milvus-io/milvus",
           "description": "Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search",
           "language": "Go",
-          "stars": 46896,
-          "score": 92,
+          "stars": 46905,
+          "score": 91.4,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 86.7,
+            "star_growth_30d": 85,
             "forks": 100,
-            "commit_activity": 84.8,
+            "commit_activity": 84.9,
             "downloads": 0
           }
         },
@@ -1282,32 +1282,15 @@
           "url": "https://github.com/qdrant/qdrant",
           "description": "Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",
           "language": "Rust",
-          "stars": 36070,
-          "score": 87.1,
+          "stars": 36084,
+          "score": 90,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 91.3,
-            "star_growth_30d": 91.6,
-            "forks": 84.2,
-            "commit_activity": 75.8,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "NirDiamant/RAG_Techniques",
-          "url": "https://github.com/NirDiamant/RAG_Techniques",
-          "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
-          "language": "Jupyter Notebook",
-          "stars": 30765,
-          "score": 81.4,
-          "rank": 3,
-          "rankChange": 1,
-          "breakdown": {
-            "stars": 85.9,
             "star_growth_30d": 100,
-            "forks": 93.9,
-            "commit_activity": 35.8,
+            "forks": 84.2,
+            "commit_activity": 75.6,
             "downloads": 0
           }
         },
@@ -1316,32 +1299,49 @@
           "url": "https://github.com/chroma-core/chroma",
           "description": "Search infrastructure for AI",
           "language": "Rust",
-          "stars": 29900,
-          "score": 69.2,
-          "rank": 4,
-          "rankChange": -1,
+          "stars": 29908,
+          "score": 74.2,
+          "rank": 3,
+          "rankChange": 1,
           "breakdown": {
             "stars": 85,
-            "star_growth_30d": 67.1,
-            "forks": 80.5,
-            "commit_activity": 44.1,
+            "star_growth_30d": 81.1,
+            "forks": 80.6,
+            "commit_activity": 44,
             "downloads": 0
           }
         },
         {
-          "fullName": "langchain4j/langchain4j",
-          "url": "https://github.com/langchain4j/langchain4j",
-          "description": "LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on the JVM. It offers a unified API over popular LLM providers and vector stores, and makes implementing tool calling (including MCP support), agents and RAG easy. It integrates seamlessly with enterprise Java frameworks like Quarkus and Spring Boot.",
-          "language": "Java",
-          "stars": 13522,
-          "score": 49.1,
-          "rank": 5,
-          "rankChange": 0,
+          "fullName": "NirDiamant/RAG_Techniques",
+          "url": "https://github.com/NirDiamant/RAG_Techniques",
+          "description": "This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebook tutorial.",
+          "language": "Jupyter Notebook",
+          "stars": 30771,
+          "score": 71.3,
+          "rank": 4,
+          "rankChange": -1,
           "breakdown": {
-            "stars": 58.5,
-            "star_growth_30d": 57.8,
-            "forks": 81.9,
-            "commit_activity": 0,
+            "stars": 85.9,
+            "star_growth_30d": 71.9,
+            "forks": 93.9,
+            "commit_activity": 35.7,
+            "downloads": 0
+          }
+        },
+        {
+          "fullName": "weaviate/weaviate",
+          "url": "https://github.com/weaviate/weaviate",
+          "description": "Weaviate is an open-source vector database that stores both objects and vectors, allowing for the combination of vector search with structured filtering with the fault tolerance and scalability of a cloud-native database​.",
+          "language": "Go",
+          "stars": 17002,
+          "score": 69.7,
+          "rank": 5,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 66.2,
+            "star_growth_30d": 59.4,
+            "forks": 56.7,
+            "commit_activity": 100,
             "downloads": 0
           }
         }
@@ -1357,12 +1357,12 @@
         "url": "https://github.com/openai/openai-python",
         "description": "The official Python library for the OpenAI API",
         "language": "Python",
-        "stars": 32396,
-        "score": 95.9,
+        "stars": 32404,
+        "score": 92,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 88.5,
+          "star_growth_30d": 77.6,
           "forks": 100,
           "commit_activity": 100,
           "downloads": 0
@@ -1374,13 +1374,13 @@
           "url": "https://github.com/openai/openai-python",
           "description": "The official Python library for the OpenAI API",
           "language": "Python",
-          "stars": 32396,
-          "score": 95.9,
+          "stars": 32404,
+          "score": 92,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 88.5,
+            "star_growth_30d": 77.6,
             "forks": 100,
             "commit_activity": 100,
             "downloads": 0
@@ -1391,15 +1391,15 @@
           "url": "https://github.com/huggingface/sentence-transformers",
           "description": "State-of-the-Art Embeddings, Retrieval, and Reranking",
           "language": "Python",
-          "stars": 19397,
-          "score": 72.3,
+          "stars": 19399,
+          "score": 79.6,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 84.9,
-            "star_growth_30d": 66.2,
+            "star_growth_30d": 38.8,
             "forks": 87.6,
-            "commit_activity": 0,
+            "commit_activity": 94.7,
             "downloads": 100
           }
         },
@@ -1408,13 +1408,13 @@
           "url": "https://github.com/unslothai/notebooks",
           "description": "250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.",
           "language": "Jupyter Notebook",
-          "stars": 5940,
-          "score": 44.2,
+          "stars": 5945,
+          "score": 45.5,
           "rank": 3,
-          "rankChange": 3,
+          "rankChange": 0,
           "breakdown": {
             "stars": 50,
-            "star_growth_30d": 59.4,
+            "star_growth_30d": 63.2,
             "forks": 60.7,
             "commit_activity": 0,
             "downloads": 0
@@ -1425,33 +1425,33 @@
           "url": "https://github.com/gufo-org/gufo",
           "description": "The open-source AI engine for AMD Strix Halo. Text, embeddings, speech, image and video models in one binary, with OpenAI-compatible APIs, caching for coding agents and model extensions. Linux and Windows.",
           "language": "C++",
-          "stars": 1614,
-          "score": 43.6,
+          "stars": 1630,
+          "score": 43.7,
           "rank": 4,
-          "rankChange": 1,
+          "rankChange": 0,
           "breakdown": {
-            "stars": 11.6,
+            "stars": 11.9,
             "star_growth_30d": 100,
-            "forks": 32.2,
+            "forks": 32.5,
             "commit_activity": 0,
             "downloads": 0
           }
         },
         {
-          "fullName": "MinishLab/model2vec",
-          "url": "https://github.com/MinishLab/model2vec",
-          "description": "Fast State-of-the-Art Static Embeddings",
+          "fullName": "huggingface/optimum",
+          "url": "https://github.com/huggingface/optimum",
+          "description": "🚀 Accelerate inference and training of 🤗 Transformers, Diffusers, TIMM and Sentence Transformers with easy to use hardware optimization tools",
           "language": "Python",
-          "stars": 2319,
-          "score": 40,
+          "stars": 3547,
+          "score": 41.9,
           "rank": 5,
-          "rankChange": 5,
+          "rankChange": 2,
           "breakdown": {
-            "stars": 22.3,
-            "star_growth_30d": 0,
-            "forks": 13.2,
-            "commit_activity": 65.1,
-            "downloads": 81.4
+            "stars": 34.8,
+            "star_growth_30d": 24.5,
+            "forks": 53,
+            "commit_activity": 0,
+            "downloads": 78.3
           }
         }
       ]
@@ -1462,54 +1462,54 @@
       "name": "数据集工具",
       "description": "LLM / ML 数据集构建、清洗与管理",
       "winner": {
-        "fullName": "mrdoob/three.js",
-        "url": "https://github.com/mrdoob/three.js",
-        "description": "JavaScript 3D Library.",
+        "fullName": "react/react",
+        "url": "https://github.com/react/react",
+        "description": "The library for web and native user interfaces.",
         "language": "JavaScript",
-        "stars": 121464,
-        "score": 87.9,
-        "rankChange": 0,
+        "stars": 251502,
+        "score": 87.8,
+        "rankChange": 1,
         "breakdown": {
-          "stars": 87.8,
-          "star_growth_30d": 79.4,
-          "forks": 94.2,
-          "commit_activity": 100,
-          "downloads": 86.9
+          "stars": 100,
+          "star_growth_30d": 66.7,
+          "forks": 98.7,
+          "commit_activity": 75.1,
+          "downloads": 100
         }
       },
       "topN": [
-        {
-          "fullName": "mrdoob/three.js",
-          "url": "https://github.com/mrdoob/three.js",
-          "description": "JavaScript 3D Library.",
-          "language": "JavaScript",
-          "stars": 121464,
-          "score": 87.9,
-          "rank": 1,
-          "rankChange": 0,
-          "breakdown": {
-            "stars": 87.8,
-            "star_growth_30d": 79.4,
-            "forks": 94.2,
-            "commit_activity": 100,
-            "downloads": 86.9
-          }
-        },
         {
           "fullName": "react/react",
           "url": "https://github.com/react/react",
           "description": "The library for web and native user interfaces.",
           "language": "JavaScript",
-          "stars": 251455,
-          "score": 85.6,
-          "rank": 2,
-          "rankChange": 3,
+          "stars": 251502,
+          "score": 87.8,
+          "rank": 1,
+          "rankChange": 1,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 57.8,
+            "star_growth_30d": 66.7,
             "forks": 98.7,
-            "commit_activity": 75.2,
+            "commit_activity": 75.1,
             "downloads": 100
+          }
+        },
+        {
+          "fullName": "mrdoob/three.js",
+          "url": "https://github.com/mrdoob/three.js",
+          "description": "JavaScript 3D Library.",
+          "language": "JavaScript",
+          "stars": 121571,
+          "score": 87.2,
+          "rank": 2,
+          "rankChange": -1,
+          "breakdown": {
+            "stars": 87.8,
+            "star_growth_30d": 80.6,
+            "forks": 94.2,
+            "commit_activity": 100,
+            "downloads": 83.5
           }
         },
         {
@@ -1517,16 +1517,33 @@
           "url": "https://github.com/firecrawl/firecrawl",
           "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
           "language": "TypeScript",
-          "stars": 221254,
-          "score": 85.6,
+          "stars": 221586,
+          "score": 82.7,
           "rank": 3,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 97.9,
             "star_growth_30d": 100,
             "forks": 78.5,
-            "commit_activity": 93.5,
-            "downloads": 63.7
+            "commit_activity": 93.4,
+            "downloads": 54.2
+          }
+        },
+        {
+          "fullName": "headroomlabs-ai/headroom",
+          "url": "https://github.com/headroomlabs-ai/headroom",
+          "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+          "language": "Python",
+          "stars": 82259,
+          "score": 78.4,
+          "rank": 4,
+          "rankChange": 6,
+          "breakdown": {
+            "stars": 81.3,
+            "star_growth_30d": 67.4,
+            "forks": 70.7,
+            "commit_activity": 98.3,
+            "downloads": 0
           }
         },
         {
@@ -1534,32 +1551,15 @@
           "url": "https://github.com/opencv/opencv",
           "description": "Open Source Computer Vision Library",
           "language": "C++",
-          "stars": 92076,
-          "score": 75.8,
-          "rank": 4,
-          "rankChange": 0,
+          "stars": 92093,
+          "score": 76.9,
+          "rank": 5,
+          "rankChange": -1,
           "breakdown": {
             "stars": 83.2,
-            "star_growth_30d": 46.6,
+            "star_growth_30d": 49.8,
             "forks": 100,
             "commit_activity": 98.2,
-            "downloads": 0
-          }
-        },
-        {
-          "fullName": "K-Dense-AI/scientific-agent-skills",
-          "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-          "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-          "language": "Python",
-          "stars": 60826,
-          "score": 71.9,
-          "rank": 5,
-          "rankChange": -2,
-          "breakdown": {
-            "stars": 76.3,
-            "star_growth_30d": 82.6,
-            "forks": 67.8,
-            "commit_activity": 51.2,
             "downloads": 0
           }
         }
@@ -1575,12 +1575,12 @@
         "url": "https://github.com/mlflow/mlflow",
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
-        "stars": 29263,
-        "score": 89.9,
+        "stars": 29288,
+        "score": 87.4,
         "rankChange": 0,
         "breakdown": {
           "stars": 89.6,
-          "star_growth_30d": 67.8,
+          "star_growth_30d": 58.1,
           "forks": 100,
           "commit_activity": 100,
           "downloads": 100
@@ -1592,13 +1592,13 @@
           "url": "https://github.com/mlflow/mlflow",
           "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
           "language": "Python",
-          "stars": 29263,
-          "score": 89.9,
+          "stars": 29288,
+          "score": 87.4,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 89.6,
-            "star_growth_30d": 67.8,
+            "star_growth_30d": 58.1,
             "forks": 100,
             "commit_activity": 100,
             "downloads": 100
@@ -1609,16 +1609,16 @@
           "url": "https://github.com/promptfoo/promptfoo",
           "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
           "language": "TypeScript",
-          "stars": 28540,
-          "score": 88.9,
+          "stars": 28591,
+          "score": 81.4,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 89.1,
-            "star_growth_30d": 100,
+            "star_growth_30d": 70.4,
             "forks": 89.4,
-            "commit_activity": 98.5,
-            "downloads": 74.6
+            "commit_activity": 98.3,
+            "downloads": 74.3
           }
         },
         {
@@ -1626,16 +1626,16 @@
           "url": "https://github.com/confident-ai/deepeval",
           "description": "The LLM Evaluation Framework",
           "language": "Python",
-          "stars": 20302,
-          "score": 82.6,
+          "stars": 20322,
+          "score": 73.7,
           "rank": 3,
           "rankChange": 0,
           "breakdown": {
             "stars": 81.8,
-            "star_growth_30d": 77.3,
-            "forks": 86.3,
-            "commit_activity": 87.1,
-            "downloads": 83.9
+            "star_growth_30d": 54.3,
+            "forks": 86.4,
+            "commit_activity": 86.9,
+            "downloads": 0
           }
         },
         {
@@ -1643,16 +1643,16 @@
           "url": "https://github.com/gepa-ai/gepa",
           "description": "Optimize prompts, code, and more with AI-powered Reflective Optimization",
           "language": "Jupyter Notebook",
-          "stars": 7878,
-          "score": 66,
+          "stars": 7890,
+          "score": 66.9,
           "rank": 4,
           "rankChange": 0,
           "breakdown": {
-            "stars": 61.4,
-            "star_growth_30d": 75.7,
-            "forks": 68.8,
-            "commit_activity": 0,
-            "downloads": 93
+            "stars": 61.5,
+            "star_growth_30d": 45.7,
+            "forks": 68.9,
+            "commit_activity": 56,
+            "downloads": 92.9
           }
         },
         {
@@ -1660,13 +1660,13 @@
           "url": "https://github.com/NVIDIA/garak",
           "description": "the LLM vulnerability scanner",
           "language": "Python",
-          "stars": 10474,
-          "score": 65.3,
+          "stars": 10488,
+          "score": 60.4,
           "rank": 5,
-          "rankChange": 2,
+          "rankChange": 0,
           "breakdown": {
             "stars": 67.6,
-            "star_growth_30d": 67.8,
+            "star_growth_30d": 48.3,
             "forks": 80.9,
             "commit_activity": 68.5,
             "downloads": 54.9
@@ -1684,15 +1684,15 @@
         "url": "https://github.com/BerriAI/litellm",
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
-        "stars": 65198,
-        "score": 99,
+        "stars": 65271,
+        "score": 99.6,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 96.2,
+          "star_growth_30d": 98.8,
           "forks": 100,
           "commit_activity": 100,
-          "downloads": 100
+          "downloads": 0
         }
       },
       "topN": [
@@ -1701,16 +1701,16 @@
           "url": "https://github.com/BerriAI/litellm",
           "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
           "language": "Python",
-          "stars": 65198,
-          "score": 99,
+          "stars": 65271,
+          "score": 99.6,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 96.2,
+            "star_growth_30d": 98.8,
             "forks": 100,
             "commit_activity": 100,
-            "downloads": 100
+            "downloads": 0
           }
         },
         {
@@ -1718,16 +1718,16 @@
           "url": "https://github.com/langfuse/langfuse",
           "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
           "language": "TypeScript",
-          "stars": 38746,
-          "score": 84.6,
+          "stars": 38799,
+          "score": 87,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 88.9,
-            "star_growth_30d": 92.9,
+            "star_growth_30d": 91.8,
             "forks": 80.5,
-            "commit_activity": 90.3,
-            "downloads": 73.4
+            "commit_activity": 90.6,
+            "downloads": 82.2
           }
         },
         {
@@ -1735,16 +1735,16 @@
           "url": "https://github.com/mlflow/mlflow",
           "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
           "language": "Python",
-          "stars": 29263,
-          "score": 80,
+          "stars": 29288,
+          "score": 86.5,
           "rank": 3,
           "rankChange": 0,
           "breakdown": {
             "stars": 82.9,
-            "star_growth_30d": 61.7,
+            "star_growth_30d": 75,
             "forks": 87.4,
             "commit_activity": 82.9,
-            "downloads": 89.4
+            "downloads": 100
           }
         },
         {
@@ -1752,15 +1752,15 @@
           "url": "https://github.com/future-agi/future-agi",
           "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
           "language": "Python",
-          "stars": 2988,
-          "score": 74.1,
+          "stars": 3064,
+          "score": 74.3,
           "rank": 4,
           "rankChange": 0,
           "breakdown": {
-            "stars": 34.3,
+            "stars": 34.8,
             "star_growth_30d": 100,
             "forks": 50.5,
-            "commit_activity": 100,
+            "commit_activity": 99.8,
             "downloads": 0
           }
         },
@@ -1769,15 +1769,15 @@
           "url": "https://github.com/comet-ml/opik",
           "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards.",
           "language": "Java",
-          "stars": 23650,
-          "score": 67.2,
+          "stars": 23661,
+          "score": 69.2,
           "rank": 5,
           "rankChange": 0,
           "breakdown": {
             "stars": 78.4,
-            "star_growth_30d": 51.7,
+            "star_growth_30d": 57.2,
             "forks": 67.2,
-            "commit_activity": 78,
+            "commit_activity": 78.1,
             "downloads": 0
           }
         }
@@ -1793,12 +1793,12 @@
         "url": "https://github.com/huggingface/transformers",
         "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
         "language": "Python",
-        "stars": 169945,
-        "score": 91.6,
-        "rankChange": 1,
+        "stars": 169997,
+        "score": 91.9,
+        "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 78.9,
+          "star_growth_30d": 80.3,
           "forks": 100,
           "commit_activity": 79,
           "downloads": 100
@@ -1810,13 +1810,13 @@
           "url": "https://github.com/huggingface/transformers",
           "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
           "language": "Python",
-          "stars": 169945,
-          "score": 91.6,
+          "stars": 169997,
+          "score": 91.9,
           "rank": 1,
-          "rankChange": 1,
+          "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 78.9,
+            "star_growth_30d": 80.3,
             "forks": 100,
             "commit_activity": 79,
             "downloads": 100
@@ -1827,50 +1827,33 @@
           "url": "https://github.com/unslothai/unsloth",
           "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
           "language": "Python",
-          "stars": 84424,
-          "score": 83.8,
+          "stars": 84563,
+          "score": 84.9,
           "rank": 2,
-          "rankChange": -1,
+          "rankChange": 0,
           "breakdown": {
-            "stars": 85.9,
-            "star_growth_30d": 95.8,
-            "forks": 75.7,
+            "stars": 86,
+            "star_growth_30d": 100,
+            "forks": 75.4,
             "commit_activity": 100,
-            "downloads": 67.1
+            "downloads": 67.3
           }
         },
         {
-          "fullName": "huggingface/peft",
-          "url": "https://github.com/huggingface/peft",
-          "description": "🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning.",
+          "fullName": "run-llama/llama_index",
+          "url": "https://github.com/run-llama/llama_index",
+          "description": "LlamaIndex is the document processing platform for AI",
           "language": "Python",
-          "stars": 22027,
-          "score": 61.7,
+          "stars": 53291,
+          "score": 66.2,
           "rank": 3,
-          "rankChange": 2,
+          "rankChange": 3,
           "breakdown": {
-            "stars": 58.9,
-            "star_growth_30d": 42.5,
-            "forks": 58.5,
-            "commit_activity": 56,
-            "downloads": 83.4
-          }
-        },
-        {
-          "fullName": "huggingface/trl",
-          "url": "https://github.com/huggingface/trl",
-          "description": "Train transformer language models with reinforcement learning.",
-          "language": "Python",
-          "stars": 20031,
-          "score": 57.9,
-          "rank": 4,
-          "rankChange": 2,
-          "breakdown": {
-            "stars": 57,
-            "star_growth_30d": 30.3,
-            "forks": 61.1,
-            "commit_activity": 72.2,
-            "downloads": 73.4
+            "stars": 76.7,
+            "star_growth_30d": 58.5,
+            "forks": 77.2,
+            "commit_activity": 48.5,
+            "downloads": 70.9
           }
         },
         {
@@ -1878,16 +1861,33 @@
           "url": "https://github.com/MakazhanAlpamys/Soup",
           "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
           "language": "Python",
-          "stars": 11229,
-          "score": 55.8,
-          "rank": 5,
-          "rankChange": 4,
+          "stars": 11265,
+          "score": 63.8,
+          "rank": 4,
+          "rankChange": 1,
           "breakdown": {
             "stars": 45.4,
-            "star_growth_30d": 50.3,
-            "forks": 52.2,
-            "commit_activity": 81,
+            "star_growth_30d": 73.1,
+            "forks": 51.8,
+            "commit_activity": 80.9,
             "downloads": 0
+          }
+        },
+        {
+          "fullName": "huggingface/trl",
+          "url": "https://github.com/huggingface/trl",
+          "description": "Train transformer language models with reinforcement learning.",
+          "language": "Python",
+          "stars": 20041,
+          "score": 62.5,
+          "rank": 5,
+          "rankChange": -1,
+          "breakdown": {
+            "stars": 57,
+            "star_growth_30d": 48.5,
+            "forks": 60.7,
+            "commit_activity": 72.3,
+            "downloads": 73.5
           }
         }
       ]
@@ -1902,12 +1902,12 @@
         "url": "https://github.com/vllm-project/vllm",
         "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
         "language": "Python",
-        "stars": 99016,
-        "score": 96.9,
+        "stars": 99084,
+        "score": 100,
         "rankChange": 0,
         "breakdown": {
           "stars": 100,
-          "star_growth_30d": 87.7,
+          "star_growth_30d": 100,
           "forks": 100,
           "commit_activity": 100,
           "downloads": 100
@@ -1919,13 +1919,13 @@
           "url": "https://github.com/vllm-project/vllm",
           "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
           "language": "Python",
-          "stars": 99016,
-          "score": 96.9,
+          "stars": 99084,
+          "score": 100,
           "rank": 1,
           "rankChange": 0,
           "breakdown": {
             "stars": 100,
-            "star_growth_30d": 87.7,
+            "star_growth_30d": 100,
             "forks": 100,
             "commit_activity": 100,
             "downloads": 100
@@ -1936,33 +1936,16 @@
           "url": "https://github.com/sgl-project/sglang",
           "description": "SGLang is a high-performance serving framework for large language models and multimodal models.",
           "language": "Python",
-          "stars": 39939,
-          "score": 83.4,
+          "stars": 39979,
+          "score": 87,
           "rank": 2,
           "rankChange": 0,
           "breakdown": {
             "stars": 79.2,
-            "star_growth_30d": 72.3,
-            "forks": 85.4,
+            "star_growth_30d": 88,
+            "forks": 85.5,
             "commit_activity": 96.9,
-            "downloads": 88.2
-          }
-        },
-        {
-          "fullName": "vllm-project/vllm-ascend",
-          "url": "https://github.com/vllm-project/vllm-ascend",
-          "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-          "language": "Python",
-          "stars": 3445,
-          "score": 62,
-          "rank": 3,
-          "rankChange": 3,
-          "breakdown": {
-            "stars": 23.1,
-            "star_growth_30d": 100,
-            "forks": 61.5,
-            "commit_activity": 82.1,
-            "downloads": 46.6
+            "downloads": 0
           }
         },
         {
@@ -1970,33 +1953,50 @@
           "url": "https://github.com/NVIDIA/TensorRT-LLM",
           "description": "TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.",
           "language": "Python",
-          "stars": 15287,
-          "score": 55.2,
-          "rank": 4,
-          "rankChange": -1,
+          "stars": 15299,
+          "score": 57.6,
+          "rank": 3,
+          "rankChange": 1,
           "breakdown": {
             "stars": 57.2,
-            "star_growth_30d": 45.8,
+            "star_growth_30d": 60.8,
             "forks": 61.3,
             "commit_activity": 83,
-            "downloads": 45.7
+            "downloads": 41.2
           }
         },
         {
-          "fullName": "vllm-project/vllm-omni",
-          "url": "https://github.com/vllm-project/vllm-omni",
-          "description": "A framework for efficient model inference with omni-modality models",
+          "fullName": "datalab-to/surya",
+          "url": "https://github.com/datalab-to/surya",
+          "description": "OCR, layout analysis, reading order, table recognition in 90+ languages",
           "language": "Python",
-          "stars": 8430,
-          "score": 48.8,
-          "rank": 5,
-          "rankChange": 0,
+          "stars": 21691,
+          "score": 46.7,
+          "rank": 4,
+          "rankChange": 5,
           "breakdown": {
-            "stars": 43.6,
-            "star_growth_30d": 61.4,
-            "forks": 57.1,
-            "commit_activity": 0,
-            "downloads": 63.3
+            "stars": 65.2,
+            "star_growth_30d": 38.1,
+            "forks": 49.6,
+            "commit_activity": 34.5,
+            "downloads": 0
+          }
+        },
+        {
+          "fullName": "kserve/kserve",
+          "url": "https://github.com/kserve/kserve",
+          "description": "Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes",
+          "language": "Go",
+          "stars": 6334,
+          "score": 45.7,
+          "rank": 5,
+          "rankChange": 2,
+          "breakdown": {
+            "stars": 37,
+            "star_growth_30d": 42.5,
+            "forks": 52.5,
+            "commit_activity": 58,
+            "downloads": 0
           }
         }
       ]
